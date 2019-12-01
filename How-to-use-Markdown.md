@@ -229,19 +229,6 @@ CREATE TABLE T1 (
 
 ![Markdown](https://ko.wikipedia.org/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4#/media/%ED%8C%8C%EC%9D%BC:Markdown-mark.svg)
 
+![My Unicorn](https://github.com/unicorn.png).
 
 ![alt text for image](../images/Introduction.png)
-
-$
-y = ax + b
-$
-
-$$
-y = ax + b
-$$
-
-$$$
-y = ax + b
-$$$
-
-![equation]
