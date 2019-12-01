@@ -225,7 +225,7 @@ CREATE TABLE T1 (
 
 ### Alt text
 
-![The_New_Feature_Logo](더뉴피쳐_최종-01.png)
+![The_New_Feature_Logo](https://github.com/DsLiner/PaperSummit/blob/master/%EB%8D%94%EB%89%B4%ED%94%BC%EC%B3%90_%EC%B5%9C%EC%A2%85-01.png)
 
 ![Markdown](https://ko.wikipedia.org/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4#/media/%ED%8C%8C%EC%9D%BC:Markdown-mark.svg)
 
